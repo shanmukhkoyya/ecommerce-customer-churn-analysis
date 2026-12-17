@@ -1,10 +1,14 @@
 <div align="center">
 <img src="assets/readme-hero.svg" width="100%" alt="Customer retention analysis"/>
-<h1>RETENTION CONTROL ROOM</h1>
+<h1>E-commerce customer churn analysis</h1>
 <p>MYSQL · E-COMMERCE CUSTOMER CHURN</p>
 </div>
 
-## Dataset pulse
+**Which customers left?** Average tenure was 3.18 among customers who churned and 11.09 among active customers. To investigate early churn, compare customers over the same observation period so newer customers have equal time to leave.
+
+[Set up the MySQL database](Ecommerce_Customer_Churn_Analysis.sql) · [Read the analysis queries](analysis/Business_Analysis_Queries.sql)
+
+## Customer counts
 <table><tr><td align="center"><h1>5,628</h1><sub>cleaned customers</sub></td><td align="center"><h1>4,680</h1><sub>active</sub></td><td align="center"><h1>948</h1><sub>churned</sub></td><td align="center"><h1>16.84%</h1><sub>churn rate</sub></td></tr></table>
 
 ## Investigation pipeline
