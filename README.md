@@ -8,6 +8,8 @@
 
 [Set up the MySQL database](Ecommerce_Customer_Churn_Analysis.sql) · [Read the analysis queries](analysis/Business_Analysis_Queries.sql)
 
+[**Read the one-page project report (PDF)**](docs/Project_Report.pdf)
+
 ## Customer counts
 <table><tr><td align="center"><h1>5,628</h1><sub>cleaned customers</sub></td><td align="center"><h1>4,680</h1><sub>active</sub></td><td align="center"><h1>948</h1><sub>churned</sub></td><td align="center"><h1>16.84%</h1><sub>churn rate</sub></td></tr></table>
 
